@@ -12,7 +12,7 @@
     "rocketseat.rocketseatreactjs",
     "simonsiefke.svg-preview",
     "tabnine.tabnine-vscode",
-    "pflannery.vscode-versionlens",
+    "legalfina.npm-version-lens",
     "snyk-security.vscode-vuln-cost",
   ]
 }
